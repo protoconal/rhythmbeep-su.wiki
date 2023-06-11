@@ -1,3 +1,4 @@
+# RhythmBeep su! Documentation
 **_A production by “Esoteric Nexus LLC” - (Tony Guo, Oscar Zhou, and Colin Kirsch)_**
 
 [Link!](https://wokwi.com/projects/367197595863686145)
